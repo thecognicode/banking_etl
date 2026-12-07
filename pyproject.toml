@@ -35,3 +35,6 @@ ignore = ["E501"]
 
 [tool.pytest.ini-options]
 testpaths = ["tests"]
+
+[tool.poetry]
+packages = [{ include = "banking_etl", from = "src" }]
