@@ -1,4 +1,8 @@
 .DS_Store
 .env
 poetry.toml
-__pycache__
+__pycache__/
+.venv/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
